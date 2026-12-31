@@ -16,7 +16,7 @@
     "fmt:write": "prettier --write \"**/*.{ts,tsx,mdx,json}\" --cache"
   },
   "dependencies": {
-    "lucide-react": "^0.577.0",
+    "lucide-react": "^1.98.0",
     "mongodb": "^6.22.0",
     "mongoose": "^8.24.15",
     "next": "14.2.35",
